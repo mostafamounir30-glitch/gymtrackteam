@@ -1,0 +1,38 @@
+# Android / Gradle
+**/.gradle/
+**/build/
+**/.idea/
+**/local.properties
+**/.kotlin/
+
+# Flutter
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.android/
+**/.ios/
+**/flutter_*.png
+**/generated_*.dart
+
+# IDE
+*.iml
+.idea/
+
+# Node.js
+**/node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
